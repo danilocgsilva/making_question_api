@@ -1,3 +1,3 @@
 #!/bin/bash
 
-uvicorn fastapi_mq_decorator_storage_example.main:app --reload --host 0.0.0.0
+uvicorn making_question_ai_api.main:app --reload --host 0.0.0.0

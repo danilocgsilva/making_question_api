@@ -1,16 +1,10 @@
 [tool.poetry]
-name = "fastapi_mq_decorator_storage_example"
+name = "making_question_ai_api"
 version = "0.1.0"
 description = "A FastAPI API example depending on making_question_ai_decorator_storage."
-authors = ["Your Name <your@email.com>"]
+authors = ["Danilo Silva <contact@danilocgsilva.me>"]
 
 [tool.poetry.dependencies]
 python = ">=3.9,<4.0"
 fastapi = "^0.110.0"
 uvicorn = {extras = ["standard"], version = "^0.29.0"}
-# Dependency from GitHub
-making-question-ai-decorator-storage = { git = "https://github.com/danilocgsilva/making_question_ai_decorator_storage.git", branch = "main" }
-
-[build-system]
-requires = ["poetry-core>=1.0.0"]
-build-backend = "poetry.core.masonry.api"
